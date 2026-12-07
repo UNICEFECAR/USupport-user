@@ -5,17 +5,16 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "lint": "eslint . --ext .js",
-    "lint-fix": "eslint . --ext .js --fix"
+    "lint": "ESLINT_USE_FLAT_CONFIG=false eslint . --ext .js",
+    "lint-fix": "ESLINT_USE_FLAT_CONFIG=false eslint . --ext .js --fix"
   },
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "eslint": "^8.48.0",
+    "eslint": "^9.39.1",
     "eslint-config-prettier": "^8.5.0",
-    "eslint-config-standard": "^17.1.0",
     "eslint-import-resolver-alias": "^1.1.2",
-    "eslint-plugin-import": "^2.28.1",
+    "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-n": "^16.0.2",
     "eslint-plugin-promise": "^6.1.1",
     "eslint-plugin-prettier": "^5.0.0",
